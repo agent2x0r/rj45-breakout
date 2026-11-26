@@ -1,0 +1,17 @@
+# Arbol Form internal state and undo history
+.arbolform/
+
+# KiCad temporary, lock, cache, and backup files
+*.lck
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+fp-info-cache
+
+# Unpacked Gerber folders (the zipped Gerbers are tracked)
+fab/*/gerber/
+
+# OS metadata
+.DS_Store
